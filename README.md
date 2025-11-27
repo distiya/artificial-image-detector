@@ -1,0 +1,1 @@
+# artificial-image-detector
